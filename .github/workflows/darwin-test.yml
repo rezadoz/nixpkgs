@@ -13,4 +13,4 @@ jobs:
       - name: Build tagstudio
         env:
           NIXPKGS_ALLOW_UNSUPPORTED_SYSTEM: "1"   # ignore platforms = linux
-        run: nix-build -A tagstudio --show-trace -L
+        run: nix-build -A tagstudio --show-trace
